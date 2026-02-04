@@ -1,0 +1,9 @@
+{
+  "name": "edge-rate-limiter-cloudflare",
+  "version": "1.0.0",
+  "description": "Edge-deployed rate limiter using Cloudflare Workers",
+  "main": "index.js",
+  "scripts": {},
+  "author": "",
+  "license": "MIT"
+}
