@@ -43,7 +43,7 @@ This project simulates that system at the edge.
 
 ---
 
-## 🧮 How the Rate Limiter Works
+## How the Rate Limiter Works
 
 1. Each incoming request is associated with a client identifier.
 2. Timestamps of recent requests are stored in memory.
